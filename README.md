@@ -1,7 +1,6 @@
 # WebDentic
 <p align="center">
 <img width="2530" height="1216" alt="web8" src="https://github.com/user-attachments/assets/8259cb73-cdcc-4394-9db2-4920a9a567bd" />
-<img width="382" height="840" alt="web111" src="https://github.com/user-attachments/assets/8e831e3c-7389-4c76-b3d6-3cfd9f294afc" />
 
 
 <img width="1919" height="6773" alt="screencapture-localhost-5182-2026-12-18-13_33_29" src="https://github.com/user-attachments/assets/c34e577c-9b3c-4adf-ad49-be8271842f39" />
