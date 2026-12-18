@@ -81,5 +81,6 @@ Playwright	Автоматическое тестирование
 
 
 <img width="1919" height="6773" alt="screencapture-localhost-5182-2026-12-18-13_33_29" src="https://github.com/user-attachments/assets/c34e577c-9b3c-4adf-ad49-be8271842f39" />
+<img width="1548" height="4279" alt="screencapture-localhost-5182-about-2026-12-18-22_24_02" src="https://github.com/user-attachments/assets/3f7b35d7-55e5-48fa-9959-2c3f5bb14004" />
 <img width="362" height="6417" alt="screencapture-localhost-5182-2026-12-18-13_35_19" src="https://github.com/user-attachments/assets/b6768308-f692-4c4f-aecf-8f89766b91bf" />
 </p>
