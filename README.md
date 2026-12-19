@@ -5,7 +5,7 @@
 <p align="center">
   
 <img width="1150" height="706" alt="Проверенное изображение" src="https://github.com/user-attachments/assets/36dff39a-9210-4b6e-ab24-896c6b6b3050" />
-<img width="720" height="450" alt="09 — Открытие ноутбука (мини)" src="https://github.com/user-attachments/assets/af57600c-d0fd-411f-a131-f8db7c113d67" />
+<img width="923" height="735" alt="image" src="https://github.com/user-attachments/assets/0627a7bf-adfe-438c-99f8-c176f1976482" />
 <img width="960" height="540" alt="10 — 3D и запись на приём" src="https://github.com/user-attachments/assets/c8cbe741-866f-436b-9377-70187d7a7a8e" />
 
 ## Что получает клиника
