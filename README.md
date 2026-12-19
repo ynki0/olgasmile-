@@ -51,7 +51,10 @@ Playwright	Автоматическое тестирование
 Главная ценность редизайна для заказчика — возможность превратить сайт клиники в удобный инструмент привлечения пациентов, выбора специалиста и организации записи на приём.
 
 <img width="1548" height="4279" alt="screencapture-localhost-5182-about-2026-12-18-22_24_02" src="https://github.com/user-attachments/assets/3f7b35d7-55e5-48fa-9959-2c3f5bb14004" />
-<img width="1548" height="5440" alt="screencapture-localhost-5182-2026-12-18-22_29_21" src="https://github.com/user-attachments/assets/82f7dc0b-befa-4375-bacc-0f23bb472def" />
-<img width="373" height="5728" alt="screencapture-localhost-5182-2026-12-18-22_30_00" src="https://github.com/user-attachments/assets/b277d994-2d68-4c27-9334-67fdac54d22e" />
+<img width="1548" height="5851" alt="screencapture-localhost-5182-2026-12-19-06_55_18" src="https://github.com/user-attachments/assets/4a8fef7a-f0f4-4f5c-b61d-bcc658126fd3" />
+<img width="373" height="6203" alt="screencapture-localhost-5182-2026-12-19-06_56_02" src="https://github.com/user-attachments/assets/f03a5869-8d9d-46c3-a69f-adcf758eabba" />
+
+
+
 
 </p>
