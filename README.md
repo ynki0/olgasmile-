@@ -4,10 +4,8 @@
 
 <p align="center">
   
-
 <img width="1150" height="706" alt="Проверенное изображение" src="https://github.com/user-attachments/assets/36dff39a-9210-4b6e-ab24-896c6b6b3050" />
 <img width="960" height="540" alt="10 — 3D и запись на приём" src="https://github.com/user-attachments/assets/c8cbe741-866f-436b-9377-70187d7a7a8e" />
-<img width="2534" height="1254" alt="Screenshot_2" src="https://github.com/user-attachments/assets/b94c7232-66c8-46da-a8e8-672b4099fdc6" />
 
 ## Что получает клиника
 
