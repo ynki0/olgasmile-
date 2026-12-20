@@ -4,9 +4,9 @@
 
 <p align="center">
   
-<img width="1150" height="706" alt="Проверенное изображение" src="https://github.com/user-attachments/assets/36dff39a-9210-4b6e-ab24-896c6b6b3050" />
-<img width="880" height="540" alt="09 — Открытие ноутбука README" src="https://github.com/user-attachments/assets/86980f3d-5617-44e0-9633-d5389121853e" />
-<img width="960" height="540" alt="10 — 3D и запись на приём" src="https://github.com/user-attachments/assets/c8cbe741-866f-436b-9377-70187d7a7a8e" />
+<img width="3520" height="2160" alt="image" src="https://github.com/user-attachments/assets/9832067f-1da4-44cf-94e6-600387e78d89" />
+<img width="880" height="540" alt="09 — Открытие ноутбука README" src="https://github.com/user-attachments/assets/f5bbd22d-d7f3-4068-9504-6f92c5cf91cf" />
+<img width="960" height="540" alt="10 — 3D и запись на приём" src="https://github.com/user-attachments/assets/9384d9a3-126a-4801-bdc0-f56599ee3438" />
 
 ## Что получает клиника
 
@@ -55,8 +55,9 @@ Playwright	Автоматическое тестирование
 - Аналитику востребованности услуг и эффективности записи.
 Главная ценность разработки для заказчика — возможность превратить сайт клиники в удобный инструмент привлечения пациентов, выбора специалиста и организации записи на приём.
 
-<img width="1548" height="4279" alt="screencapture-localhost-5182-about-2026-12-18-22_24_02" src="https://github.com/user-attachments/assets/3f7b35d7-55e5-48fa-9959-2c3f5bb14004" />
-<img width="1571" height="5713" alt="screencapture-localhost-5182-2026-12-19-12_14_07" src="https://github.com/user-attachments/assets/60a84262-ade8-4a79-95a8-605c537547d9" />
-<img width="373" height="6070" alt="screencapture-localhost-5182-2026-12-19-12_14_21" src="https://github.com/user-attachments/assets/95d1d2e5-7701-46f6-bebd-858ef91524b0" />
+<img width="1813" height="5282" alt="screencapture-localhost-5182-about-2026-12-21-02_44_22" src="https://github.com/user-attachments/assets/842351a7-a3be-47d2-b53e-5fa7dd387aa2" />
+<img width="1800" height="6789" alt="02 — Главная" src="https://github.com/user-attachments/assets/30a662fa-3613-418e-8a1f-004acb8d2c63" />
+<img width="780" height="13676" alt="02 — Главная" src="https://github.com/user-attachments/assets/37520b6d-f0d7-463b-8cfa-c053d1ff5511" />
+
 
 </p>
