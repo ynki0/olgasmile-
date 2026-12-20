@@ -6,7 +6,7 @@
   
 <img width="3520" height="2160" alt="image" src="https://github.com/user-attachments/assets/9832067f-1da4-44cf-94e6-600387e78d89" />
 <img width="880" height="540" alt="09 — Открытие ноутбука README" src="https://github.com/user-attachments/assets/f5bbd22d-d7f3-4068-9504-6f92c5cf91cf" />
-<img width="960" height="540" alt="10 — 3D и запись на приём" src="https://github.com/user-attachments/assets/9384d9a3-126a-4801-bdc0-f56599ee3438" />
+<img width="960" height="540" alt="10 — 3D и запись на приём" src="https://github.com/user-attachments/assets/a8dd3976-e363-4f06-b90b-f104da78af32" />
 
 ## Что получает клиника
 
